@@ -1,0 +1,12 @@
+# Local installation files and credentials
+config.json
+Login-Info.txt
+server.pid
+logs/
+app/
+runtime/
+downloads/
+*.lnk
+*.exe
+*.tar.gz
+*.zip
